@@ -1,0 +1,292 @@
+/* ============================================= */
+/* ===== Responsive CSS for Homepage ========= */
+/* ============================================= */
+
+/* ===== Global Responsive ===== */
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+:root {
+    --primary-color: #0d1b2a; /* Dark Blue */
+    --accent-color: #ff6600;  /* Orange */
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--primary-color);
+  padding: 15px 10%;
+  position: relative;
+  z-index: 1000;
+}
+
+/* Logo + Name */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-container img {
+  height: 50px; /* Adjust as needed */
+  width: auto;
+}
+
+.logo-container .school-name {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: var(--accent-color);
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background-color: var(--primary-color);
+    display: none;
+    padding: 20px 0;
+  }
+
+  .nav-links li {
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+/* Hamburger animation */
+.hamburger.toggle span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.toggle span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.toggle span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+/* Logo + School Name */
+.logo-container a {
+    display: flex;          /* Makes image and text inline-flex */
+    align-items: center;    /* Vertically centers text with logo */
+    gap: 15px;              /* Space between logo and text */
+    text-decoration: none;  /* Remove underline */
+}
+
+.logo-container img {
+    height: 50px; /* Logo height */
+    width: auto;
+}
+
+.logo-container .school-name {
+    color: #fff;
+    font-size: 32px;      /* Bigger text */
+    font-weight: 800;
+    line-height: 1;       /* Ensure vertical alignment */
+}
+
+/* ===== Hero Section ===== */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 42px;
+    }
+    .hero p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+    .hero p {
+        font-size: 16px;
+    }
+    .hero .btn-primary {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+/* ===== Cards / Why Choose Us ===== */
+.cards-container, .why-choose-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    .cards-container, .why-choose-container {
+        gap: 20px;
+    }
+}
+
+/* ===== Principal / Director Section ===== */
+.principal-director {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.principal-card, .director-card {
+    flex: 1 1 300px;
+    max-width: 350px;
+}
+
+.principal-card img, .director-card img {
+    width: 150px;
+    height: 150px;
+}
+
+@media (max-width: 768px) {
+    .principal-card img, .director-card img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+/* ===== News Slider ===== */
+@media (max-width: 1024px) {
+    .slider-container {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 768px) {
+    .slider-container {
+        max-width: 100%;
+    }
+    .slide {
+        font-size: 16px;
+        padding: 15px 20px;
+    }
+}
+
+/* ===== Gallery Preview ===== */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 10px;
+    }
+}
+
+/* ===== Footer ===== */
+@media(max-width: 900px){
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+@media(max-width: 480px){
+    .footer-column h3 {
+        font-size: 16px;
+    }
+    .footer-column p, .footer-column li, .footer-column a {
+        font-size: 13px;
+    }
+    .social-icons a {
+        width: 35px;
+        height: 35px;
+    }
+    .social-icons a svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* ===== Optional Enhancements ===== */
+
+/* Hero button and cards can shrink slightly on very small screens */
+@media(max-width: 400px){
+    .hero h1 {
+        font-size: 28px;
+    }
+    .hero p {
+        font-size: 14px;
+    }
+    .btn-primary {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+    .cards-container, .why-choose-container {
+        gap: 15px;
+    }
+}

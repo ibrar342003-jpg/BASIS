@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>THE BASIS SCHOOL SIRSINAI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <!--JS-->
+    <link rel="" href="assets/js/script.js">
+</head> 
+
+<body>
+
+   <header>
+   <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo-container">
+    <a href="index.html">
+      <img src="assets/images/logo.png" alt="The BASIS School Logo" />
+      <span class="school-name">THE BASIS SCHOOL</span>
+    </a>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="academics.html">Academics</a></li>
+    <li><a href="admissions.html">Admissions</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <!-- Hamburger -->
+  <div class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>ADMISSIONS OPEN – 2026 SESSION</h1>
+        <h2>THE BASIS SCHOOL SIRSINAI</h2>
+        <p>Empowering Students with Knowledge, Discipline & Excellence</p>
+
+        <div class="hero-buttons">
+            <a href="https://wa.me/923479534600" class="btn-primary">WHATSAPP</a>
+            <a href="about.html" class="btn-secondary">Learn More</a>
+        </div>
+    </div>
+</section>
+
+<!-- News & Announcements Section -->
+<section class="news-slider">
+    <div class="section-title">
+        <h2>Latest News & Announcements</h2>
+        <p>Stay updated with the latest events, admissions, and achievements at THE BASIS SCHOOL SIRSINAI.</p>
+    </div>
+
+    <div class="slider-container">
+
+        <!-- Slide 1 -->
+        <div class="slide active">
+            <p>📢 <span class="highlight">Admissions Open</span> for 2026 Session! Apply now to secure your child's seat.</p>
+            <span>Jan 10, 2026</span>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <p>🏆 Our students <span class="highlight">won the inter-school science competition 2025</span>. Congratulations to all participants!</p>
+            <span>Dec 20, 2025</span>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <p>📚 The school library has received <span class="highlight">new books and resources</span> for all classes. Explore and enjoy reading!</p>
+            <span>Nov 15, 2025</span>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide">
+            <p>🎨 An <span class="highlight">Art Exhibition</span> for classes 6–10 is scheduled on Feb 25, 2026. Don’t miss it!</p>
+            <span>Feb 05, 2026</span>
+        </div>
+
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="slider-controls">
+        <button id="prev">&#10094;</button>
+        <button id="next">&#10095;</button>
+    </div>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const hamburger = document.querySelector(".hamburger");
+  const navLinks = document.querySelector(".nav-links");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active"); // This shows/hides the menu
+    hamburger.classList.toggle("toggle"); // This animates the bars
+  });
+});
+</script>
+
+<!-- Why Choose Us Section -->
+<section class="features">
+    
+    <div class="section-title">
+        <h2>Why Choose THE BASIS SCHOOL?</h2>
+        <p>We are committed to excellence in education, discipline, and character building.</p>
+    </div>
+
+    <div class="features-container">
+
+        <a href="faculty.html" class="feature-card">
+            <div class="feature-icon">🎓</div>
+            <h3>Qualified Faculty</h3>
+            <p>Highly experienced and professional teachers dedicated to student success.</p>
+        </a>
+
+        <a href="academics.html" class="feature-card">
+            <div class="feature-icon">🏫</div>
+            <h3>Modern Classrooms</h3>
+            <p>Spacious, clean, and well-equipped classrooms for an effective learning experience.</p>
+        </a>
+
+        <a href="academics.html" class="feature-card">
+            <div class="feature-icon">🔬</div>
+            <h3>Science & Computer Labs</h3>
+            <p>Advanced lab facilities to promote practical and technical knowledge.</p>
+        </a>
+
+        <a href="contact.html" class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>Safe & Disciplined Environment</h3>
+            <p>Secure campus with proper supervision and a respectful atmosphere.</p>
+        </a>
+
+        <a href="gallery.html" class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>Well-Stocked Library</h3>
+            <p>A rich collection of academic and general books to enhance reading habits.</p>
+        </a>
+
+        <a href="gallery.html" class="feature-card">
+            <div class="feature-icon">⚽</div>
+            <h3>Co-Curricular Activities</h3>
+            <p>Sports, debates, competitions, and activities for complete personality development.</p>
+        </a>
+
+    </div>
+
+</section>
+
+    <!-- Principal & Director Message Section -->
+<section class="leadership">
+    <div class="section-title">
+        <h2>Message from Our Leadership</h2>
+        <p>Meet our Principal and Director guiding THE BASIS SCHOOL SIRSINAI with knowledge, discipline, and Islamic values.</p>
+    </div>
+
+    <div class="leadership-container">
+
+        <!-- Principal -->
+        <div class="leader-card">
+            <div class="leader-photo">
+                <img src="assets/images/principal.jpg" alt="Principal Muhammad Khalifa">
+            </div>
+            <h3>Muhammad Khalifa</h3>
+            <p class="role">Principal</p>
+            <p class="leader-message">
+                At THE BASIS SCHOOL SIRSINAI, we strive for excellence in academics while instilling strong Islamic moral values in our students.  
+                Our mission is to nurture confident, God-conscious, and responsible individuals who are prepared to face challenges of the modern world with knowledge, integrity, and character.  
+                We believe that learning is a responsibility (Amanah) and encourage students to grow intellectually and spiritually, maintaining respect for themselves and others.
+            </p>
+        </div>
+
+        <!-- Director -->
+        <div class="leader-card">
+            <div class="leader-photo">
+                <img src="assets/images/director.png" alt="Director Hafsa Ajmal">
+            </div>
+            <h3>Hafsa Ajmal</h3>
+            <p class="role">Director & Head Mistress</p>
+            <p class="leader-message">
+                Our vision at THE BASIS SCHOOL SIRSINAI is to develop future leaders grounded in Islamic values, academic excellence, and ethical principles.  
+                We focus on holistic development, including co-curricular activities, discipline, and community service, ensuring a safe and nurturing environment for all students.  
+                By combining modern education with moral guidance, we aim to inspire students to become responsible, ethical, and successful in both this world and the Hereafter.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Academics Section -->
+<section class="academics">
+    <div class="section-title">
+        <h2>Our Academic Programs</h2>
+        <p>Providing structured and holistic education for boys and girls at THE BASIS SCHOOL SIRSINAI.</p>
+    </div>
+
+    <div class="academics-container">
+
+        <!-- Boys Section -->
+        <div class="academic-card">
+            <div class="academic-icon">👦</div>
+            <h3>Boys</h3>
+            <p>Playgroup to Class 6</p>
+            <a href="academics.html" class="btn-secondary-small">View Curriculum</a>
+        </div>
+
+        <!-- Girls Section -->
+        <div class="academic-card">
+            <div class="academic-icon">👧</div>
+            <h3>Girls</h3>
+            <p>Playgroup to Class 10</p>
+            <a href="academics.html" class="btn-secondary-small">View Curriculum</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Gallery Preview Section -->
+<section class="gallery-preview">
+    <div class="section-title">
+        <h2>School Moments</h2>
+        <p>A glimpse of life at THE BASIS SCHOOL SIRSINAI</p>
+    </div>
+
+    <div class="gallery-container">
+        <a href="gallery.html"><img src="assets/images/gallery1.jpg" alt="School Activity 1"></a>
+        <a href="gallery.html"><img src="assets/images/gallery2.jpg" alt="School Activity 2"></a>
+        <a href="gallery.html"><img src="assets/images/gallery3.jpg" alt="School Activity 3"></a>
+        <a href="gallery.html"><img src="assets/images/gallery4.jpg" alt="School Activity 4"></a>
+    </div>
+
+    <a href="gallery.html" class="btn-primary">View Full Gallery</a>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const slides = document.querySelectorAll(".slide");
+    const nextBtn = document.getElementById("next");
+    const prevBtn = document.getElementById("prev");
+    let currentIndex = 0;
+
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove("active"));
+        slides[index].classList.add("active");
+    }
+
+    function nextSlide() {
+        currentIndex = (currentIndex + 1) % slides.length;
+        showSlide(currentIndex);
+    }
+
+    function prevSlide() {
+        currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+        showSlide(currentIndex);
+    }
+
+    nextBtn.addEventListener("click", nextSlide);
+    prevBtn.addEventListener("click", prevSlide);
+
+    // Show first slide
+    showSlide(currentIndex);
+
+    // Auto slide every 5 seconds
+    setInterval(nextSlide, 5000);
+});
+</script>
+<!-- Footer Section -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-column">
+            <h3>About THE BASIS SCHOOL SIRSINAI</h3>
+            <p>Providing quality education with Islamic moral values and holistic development for boys and girls.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p>📍 Sirsinai, Swat, Pakistan</p>
+            <p>📞 +92 346 9052499</p>
+            <p>✉️ info@thebasisschool.com</p>
+        </div>
+
+       <!-- Social Media -->
+<div class="footer-column">
+    <h3>Follow Us</h3>
+    <div class="social-icons">
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/SirsinaiSwat37" target="_blank" title="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M22.675 0h-21.35C.595 0 0 .593 0 1.326v21.348C0 23.407.595 24 1.325 24H12v-9.294H9.293v-3.622H12V8.413c0-2.675 1.634-4.134 4.017-4.134 1.14 0 2.12.085 2.403.123v2.787h-1.65c-1.294 0-1.546.615-1.546 1.518v1.992h3.09l-.403 3.622h-2.687V24h5.27c.73 0 1.325-.593 1.325-1.326V1.326C24 .593 23.405 0 22.675 0z"/>
+            </svg>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/923469052499" target="_blank" title="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M20.52 3.48A11.932 11.932 0 0 0 12 0C5.373 0 0 5.373 0 12a11.9 11.9 0 0 0 1.664 6.003L0 24l6.12-1.637A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12 0-3.2-1.256-6.205-3.48-8.52zm-8.522 18c-2.217 0-4.39-.585-6.275-1.69l-.447-.26-3.643.97.97-3.653-.285-.457A9.959 9.959 0 0 1 2 12c0-5.523 4.477-10 10-10 2.653 0 5.144 1.036 7.003 2.924a9.944 9.944 0 0 1 2.917 7.076c0 5.523-4.477 10-10 10zm5.356-7.565c-.297-.149-1.758-.867-2.03-.967-.273-.099-.472-.149-.671.15-.198.297-.767.967-.94 1.164-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.654-2.058-.173-.297-.018-.458.13-.606.134-.134.297-.347.446-.52.149-.173.198-.297.298-.495.099-.198.05-.372-.025-.52-.075-.149-.671-1.615-.92-2.21-.242-.579-.487-.5-.671-.51l-.573-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.093 3.195 5.07 4.48.709.306 1.262.489 1.693.625.711.227 1.36.195 1.87.118.57-.085 1.758-.718 2.006-1.41.248-.69.248-1.283.173-1.41-.074-.126-.272-.198-.57-.347z"/>
+            </svg>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@yourprofile" target="_blank" title="TikTok">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 5.304 3.438 9.8 8.207 11.387v-8.064H5.897V12h2.31V9.797c0-2.284 1.356-3.544 3.437-3.544.997 0 2.042.177 2.042.177v2.243h-1.147c-1.129 0-1.48.698-1.48 1.415V12h2.52l-.403 2.323h-2.117v8.064C20.562 21.8 24 17.304 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+        </a>
+
+    </div>
+</div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 THE BASIS SCHOOL SIRSINAI. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+
+</html>
